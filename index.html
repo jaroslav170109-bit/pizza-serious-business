@@ -9,7 +9,7 @@
 <body>
 
     <!-- 1. Yläpalkki (Navigaatio ja logo) -->
-    <!-- rautalankamallin rakenn: Logo Pizza Enrico : Etusivu : Menu : Tilaa ja lahjakortit : Meistä : Palaute ja yhteys[cite: 4] -->
+    <!-- rautalankamallin rakenn: Logo Pizza Enrico : Etusivu : Menu : Tilaa ja lahjakortit : Meistä : Palaute ja yhteys -->
     <header>
         <div class="logo">
             <h1>Pizza Enrico</h1>
@@ -27,33 +27,33 @@
 
     <main>
 
-        <!-- 2. Hero-osio (Otsikko, esittely ja yhteystiedot)[cite: 4] -->
-        <!-- Vastaa luokkakaavion Pizza Enrico -luokkaa (nimi, osoite, puhelin, aukioloajat, naytaYhteystiedot())[cite: 1] -->
+        <!-- 2. Hero-osio (Otsikko, esittely ja yhteystiedot) -->
+        <!-- Vastaa luokkakaavion Pizza Enrico -luokkaa (nimi, osoite, puhelin, aukioloajat, naytaYhteystiedot()) -->
         <section id="etusivu" class="hero-section">
             <h2>Tervetuloa Pizza Enricoon!</h2>
             <p>Parasta pizzaa ja lounasta kaupungissa.</p>
             
-            <!-- Yhteystiedot-lohko, jota JavaScript voi päivittää tai näyttää (naytaYhteystiedot)[cite: 1] -->
+            <!-- Yhteystiedot-lohko, jota JavaScript voi päivittää tai näyttää (naytaYhteystiedot) -->
             <div class="yhteystiedot">
-                <p><strong>Osoite:</strong> Korsholmantie 2, Puhos[cite: 4]</p>
+                <p><strong>Osoite:</strong> Korsholmantie 2, Puhos</p>
                 <p><strong>Puh:</strong> <span class="puhelin">040-1234567</span></p>
                 <p><strong>Aukioloajat:</strong> Ma-Su 10:00 - 21:00</p>
             </div>
 
-            <!-- Toimintopainikkeet (Hero-osio)[cite: 4] -->
+            <!-- Toimintopainikkeet (Hero-osio) -->
             <div class="hero-buttons">
                 <a href="#menu"><button type="button">Katso Menu</button></a>
                 <a href="#tilaus"><button type="button">Tilaa nyt</button></a>
             </div>
         </section>
 
-        <!-- 3. Menu ja lounastarjous[cite: 4] -->
-        <!-- Vastaa MenuTuote-luokkaa (nimi, kategoria, hinta, ruokavalio, suodataRuokavalio())[cite: 1] -->
+        <!-- 3. Menu ja lounastarjous -->
+        <!-- Vastaa MenuTuote-luokkaa (nimi, kategoria, hinta, ruokavalio, suodataRuokavalio()) -->
         <section id="menu" class="menu-section">
             <h2>Menu ja lounastarjous</h2>
-            <p class="lounas-info">Lounastarjous: 13,90 € / 14,90 €[cite: 4]</p>
+            <p class="lounas-info">Lounastarjous: 13,90 € / 14,90 €</p>
 
-            <!-- Suodatuspainikkeet JS-toiminnallisuutta varten (suodataRuokavalio)[cite: 1, 2, 4] -->
+            <!-- Suodatuspainikkeet JS-toiminnallisuutta varten (suodataRuokavalio) -->
             <!-- data-filter-attribuutin avulla JavaScript tunnistaa valitun ruokavalion helposti -->
             <div class="filter-buttons">
                 <button type="button" data-filter="kaikki">Kaikki</button>
@@ -61,10 +61,10 @@
                 <button type="button" data-filter="gluteeniton">Gluteeniton</button>
             </div>
 
-            <!-- Tuotekortit (MenuTuote-oliot)[cite: 1, 4] -->
+            <!-- Tuotekortit (MenuTuote-oliot) -->
             <!-- data-kategoria-attribuutti helpottaa tuotteiden suodatusta JavaScriptillä -->
             <div class="tuote-list">
-                <!-- Tuote 1: Margherita[cite: 4] -->
+                <!-- Tuote 1: Margherita -->
                 <article class="tuote-kortti" data-kategoria="kasvis gluteeniton">
                     <h3>Margherita</h3>
                     <p>Kategoria: Pizzat</p>
@@ -72,7 +72,7 @@
                     <p class="hinta">11,50 €</p>
                 </article>
 
-                <!-- Tuote 2: Pepperoni[cite: 4] -->
+                <!-- Tuote 2: Pepperoni -->
                 <article class="tuote-kortti" data-kategoria="liha">
                     <h3>Pepperoni</h3>
                     <p>Kategoria: Pizzat</p>
@@ -80,7 +80,7 @@
                     <p class="hinta">13,00 €</p>
                 </article>
 
-                <!-- Tuote 3: Kebab[cite: 4] -->
+                <!-- Tuote 3: Kebab -->
                 <article class="tuote-kortti" data-kategoria="liha">
                     <h3>Kebab</h3>
                     <p>Kategoria: Kebabit</p>
@@ -88,7 +88,7 @@
                     <p class="hinta">12,00 €</p>
                 </article>
 
-                <!-- Tuote 4: Lounas[cite: 4] -->
+                <!-- Tuote 4: Lounas -->
                 <article class="tuote-kortti" data-kategoria="lounas">
                     <h3>Päivän lounas</h3>
                     <p>Kategoria: Lounas</p>
@@ -98,20 +98,20 @@
             </div>
         </section>
 
-        <!-- 4. Tilaus ja lahjakortit[cite: 2, 4] -->
-        <!-- Vastaa Lahjakortti-luokkaa (arvo, etukoodi, valitseSumma(), laskeAlennus())[cite: 1] sekä käyttötapauskaaviota[cite: 2] -->
+        <!-- 4. Tilaus ja lahjakortit -->
+        <!-- Vastaa Lahjakortti-luokkaa (arvo, etukoodi, valitseSumma(), laskeAlennus()) sekä käyttötapauskaaviota -->
         <section id="tilaus" class="tilaus-section">
             <h2>Tilaus ja lahjakortit</h2>
             
-            <!-- Tilausvaihtoehdot ja linkit (avaaTilauslinkki(palvelu))[cite: 1, 4] -->
+            <!-- Tilausvaihtoehdot ja linkit (avaaTilauslinkki(palvelu)) -->
             <div class="tilaus-linkit">
-                <h3>Tilausvaihtoehdot: Kuljetus, Nouto, Paikan päällä[cite: 4]</h3>
-                <p>Tilaa suoraan kumppaneidemme kautta (20–250 €):[cite: 2]</p>
+                <h3>Tilausvaihtoehdot: Kuljetus, Nouto, Paikan päällä</h3>
+                <p>Tilaa suoraan kumppaneidemme kautta (20–250 €):</p>
                 <a href="https://wolt.com" target="_blank" rel="noopener"><button type="button" data-palvelu="wolt">Wolt</button></a>
                 <a href="https://ubereats.com" target="_blank" rel="noopener"><button type="button" data-palvelu="ubereats">Uber Eats</button></a>
             </div>
 
-            <!-- Lahjakortit ja edut (valitseSumma(), laskeAlennus())[cite: 1, 4] -->
+            <!-- Lahjakortit ja edut (valitseSumma(), laskeAlennus()) -->
             <div class="lahjakortti-box">
                 <h3>Lahjakortit ja edut</h3>
                 <p>Valitse summa:</p>
@@ -123,7 +123,7 @@
                     <button type="button" data-arvo="200">200 €</button>
                 </div>
 
-                <!-- Summan päivitys ja etukoodin syöttö[cite: 1, 4] -->
+                <!-- Summan päivitys ja etukoodin syöttö -->
                 <div class="lahjakortti-input">
                     <label for="etukoodi">Etukoodi tai oma summa:</label>
                     <input type="text" id="etukoodi" name="etukoodi" placeholder="Syötä summa tai etukoodi">
@@ -133,25 +133,33 @@
             </div>
         </section>
 
-        <!-- 5. Tietoa meistä ja sijainti[cite: 4] -->
-        <!-- Vastaa kaavion kohtia: Historia, ruoan valmistus, sijainti kartalta ja aukioloajat[cite: 3, 4] -->
+        <!-- 5. Tietoa meistä ja sijainti -->
+        <!-- Vastaa kaavion kohtia: Historia, ruoan valmistus, sijainti kartalta ja aukioloajat -->
         <section id="meista" class="about-section">
             <h2>Tietoa meistä ja sijainti</h2>
             <p>Pizza Enrico valmistaa perinteisiä pizzoja ja kebabeja tuoreista, laadukkaista raaka-aineista.</p>
-            <p><strong>Osoite:</strong> Korsholmantie 2, Puhos[cite: 4]</p>
+            <p><strong>Osoite:</strong> Korsholmantie 2, Puhos</p>
             <p><strong>Aukioloajat:</strong> Ma-Su 10:00 - 21:00</p>
             
-            <!-- Paikkamerkki kartalle (esim. Google Maps -upotus tai kuva)[cite: 3] -->
+            <!-- Paikkamerkki kartalle (esim. Google Maps -upotus tai kuva) -->
+                        <!-- Paikkamerkki kartalle -->
             <div class="map-placeholder">
-                <p>[Kartta / Sijainti -alue]</p>
+                <iframe
+                    title="Korsholmantie 2, Puhos"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=27.75%2C64.30%2C28.15%2C64.46&amp;layer=mapnik&amp;marker=64.3817%2C27.9421"
+                    style="width: 100%; height: 100%; border: 0;"
+                    loading="lazy">
+                </iframe>
             </div>
+
+
         </section>
 
-        <!-- 6. Asiakaspalaute[cite: 4] -->
-        <!-- Vastaa Asiakaspalaute-luokkaa (lahettaja, sahkoposti, viesti, tarkistaKentat(), lahetaPalaute())[cite: 1] -->
+        <!-- 6. Asiakaspalaute -->
+        <!-- Vastaa Asiakaspalaute-luokkaa (lahettaja, sahkoposti, viesti, tarkistaKentat(), lahetaPalaute()) -->
         <section id="palaute" class="palaute-section">
             <h2>Asiakaspalaute</h2>
-            <!-- Lomakkeen ID mahdollistaa helpon käsittelyn JS:llä (tarkistaKentat ja lahetaPalaute)[cite: 1, 2] -->
+            <!-- Lomakkeen ID mahdollistaa helpon käsittelyn JS:llä (tarkistaKentat ja lahetaPalaute) -->
             <form id="feedback-form">
                 <div>
                     <label for="lahettaja">Nimi:</label><br>
@@ -166,17 +174,17 @@
                     <textarea id="viesti" name="viesti" rows="4" required></textarea>
                 </div>
                 <button type="submit">Lähetä palaute</button>
-                <!-- Kuittausviestin paikka JS-tarkistuksen jälkeen[cite: 4] -->
+                <!-- Kuittausviestin paikka JS-tarkistuksen jälkeen -->
                 <p id="palaute-kuittaus"></p>
             </form>
         </section>
 
     </main>
 
-    <!-- 7. Alatunniste (Yhteystiedot ja some)[cite: 2, 4] -->
+    <!-- 7. Alatunniste (Yhteystiedot ja some) -->
     <footer>
         <p>&copy; 2026 Pizza Enrico. Kaikki oikeudet pidätetään.</p>
-        <p>Puhelin: 040-1234567 | Osoite: Korsholmantie 2, Puhos[cite: 4]</p>
+        <p>Puhelin: 040-1234567 | Osoite: Korsholmantie 2, Puhos</p>
         <div class="social-links">
             <a href="#">Facebook</a> | <a href="#">Instagram</a>
         </div>
